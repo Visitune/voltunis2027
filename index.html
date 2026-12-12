@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vol Nantes / Rennes – Tunis · Veille des prix 2027</title>
-<meta name="description" content="Veille des prix Nantes/Rennes – Tunis, 2 personnes, semaines candidates 2027 : 9-16 avril, février, avril, juin.">
+<meta name="description" content="Veille des prix Nantes/Rennes – Tunis, 1 et 2 personnes, semaines candidates 2027 : 9-16 avril, février, avril, juin.">
 <style>
 :root{--bg:#f4f6f8;--card:#fff;--text:#17202a;--muted:#5b6b7a;--accent:#0b6e4f;--accent-soft:#e3f2ec;--warn:#b3261e;--warn-soft:#fdecea;--border:#dbe3ea;--gold:#8a6d00;--gold-soft:#fdf3d7}
 @media (prefers-color-scheme:dark){:root{--bg:#10161c;--card:#1a232e;--text:#eef3f7;--muted:#9fb0c0;--accent:#3ecf9a;--accent-soft:#12352a;--warn:#ff8a80;--warn-soft:#3d1a17;--border:#2c3a47;--gold:#ffd54f;--gold-soft:#3a3312}}
@@ -29,6 +29,8 @@ h2{font-size:1.25rem;margin:4px 0}
 .badge{display:inline-block;font-weight:700;font-size:.78rem;padding:3px 9px;border-radius:999px;margin:2px 4px 2px 0}
 .early-badge{background:var(--warn-soft);color:var(--warn)}
 .pref-badge{background:var(--gold-soft);color:var(--gold)}
+.plan{background:var(--gold-soft);border-radius:10px;padding:10px 12px;margin:10px 0;font-size:.95rem}.plan strong{color:var(--gold)}
+.price1{color:var(--muted);font-weight:700;font-size:.95rem;text-align:right}
 .nodirect{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:10px 12px;margin:10px 0;font-weight:600}
 .rules li{margin:4px 0}footer{color:var(--muted);font-size:.88rem;margin-top:28px}
 @media (max-width:560px){.price{font-size:2rem}nav a{flex:1 1 30%;font-size:.92rem}}
@@ -37,13 +39,14 @@ h2{font-size:1.25rem;margin:4px 0}
 <body>
 <main>
 <h1>✈️ Vol Nantes / Rennes – Tunis</h1>
-<p class="sub">Veille des prix pour <strong>2 personnes</strong>, en <strong>euros</strong>, taxes incluses, prix cible <strong>600 €</strong>. Relevé Google Flights du <strong>12 décembre 2026</strong>.</p>
+<p class="sub">Veille des prix en <strong>euros</strong>, taxes incluses, prix cible <strong>600 € pour 2</strong>. Chaque option affiche le prix <strong>pour 2 personnes</strong> relevé et le prix <strong>par personne, calculé</strong> (total divisé par 2). Relevé Google Flights du <strong>12 décembre 2026</strong>.</p>
 <nav id="nav"></nav>
 <section class="card best" id="best"></section>
 <section class="card"><strong>Mes règles</strong>
 <ul class="rules">
 <li><strong>Nantes : vols directs uniquement.</strong> Rennes : escales acceptées.</li>
 <li>Préférence : <strong>Transavia direct au départ de Nantes, départ après 9 h</strong> (pas de départ vers 6 h). Retour tardif accepté.</li>
+<li>Prix par personne = prix pour 2 divisé par 2, arrondi à l'euro, calculé : le relevé était pour 2 personnes, ce n'est pas un tarif 1 personne relevé.</li>
 <li>Départs avant 9 h signalés en rouge. Billets séparés et compartiment supérieur non inclus indiqués quand le relevé le précise.</li>
 </ul></section>
 <div id="weeks"></div>
@@ -59,8 +62,9 @@ const DATA = {
   "weeks": [
     {
       "id": "avril-9-16",
-      "title": "9–16 avril · préférence épouse",
-      "note": "Aller vendredi 9 avril 2027, retour vendredi 16 avril 2027. Dates préférées par l'épouse de MM ; tarif Transavia signalé par MM et vérifié au relevé. Attention planning : Crêpe de Brocéliande confirmée 12–14 avril, fenêtre jusqu'au 5 juin.",
+      "title": "9–16 avril",
+      "note": "Aller vendredi 9 avril 2027, retour vendredi 16 avril 2027.",
+      "planning": "Crêpe de Brocéliande 12–14/04 confirmé, fenêtre jusqu'au 05/06, à déplacer ; Val'Prim 15–16/04 à valider, fenêtre jusqu'au 28/05, à déplacer ; Audis 8–9/04 déjà refusé.",
       "noDirect": [],
       "options": [
         {
@@ -84,6 +88,7 @@ const DATA = {
       "id": "fevrier",
       "title": "Semaine de février",
       "note": "Départ samedi 20 ou dimanche 21 février 2027 · retour vendredi 26, samedi 27 ou dimanche 28 février 2027. Vacances scolaires zones A et B.",
+      "planning": "Semaine du 22 au 26/02 déjà libre dans le planning, aucun audit à déplacer ; vérifier les jours bloqués Tiliz du 22 au 26/02.",
       "noDirect": [
         "Nantes 20 → 26 février : aucun vol direct",
         "Nantes 20 → 28 février : aucun vol direct",
@@ -216,6 +221,7 @@ const DATA = {
       "id": "avril",
       "title": "Semaine d'avril (17–25)",
       "note": "Départ samedi 17 ou dimanche 18 avril 2027 · retour vendredi 23, samedi 24 ou dimanche 25 avril 2027. Vacances scolaires zone B : prix élevés.",
+      "planning": "Biobreizh 19–20/04 à valider, fenêtre jusqu'au 21/06, à étudier ; Ideal Blue 26/04 refusé. Semaine de vacances scolaires.",
       "noDirect": [
         "Nantes départ dimanche 18 avril : aucun vol direct (toutes dates de retour)"
       ],
@@ -360,7 +366,8 @@ const DATA = {
     {
       "id": "juin",
       "title": "Semaine de juin",
-      "note": "Départ samedi 19 ou dimanche 20 juin 2027 · retour vendredi 25, samedi 26 ou dimanche 27 juin 2027. Hors vacances scolaires, semaine Tunisie visée.",
+      "note": "Départ samedi 19 ou dimanche 20 juin 2027 · retour vendredi 25, samedi 26 ou dimanche 27 juin 2027. Hors vacances scolaires.",
+      "planning": "Lacheteau Vallet visio 21/06 et Naturenvie 22–24/06 à déplacer pour libérer la semaine du 21 au 25/06 ; Covi Nançay refusé.",
       "noDirect": [],
       "options": [
         {
@@ -384,6 +391,7 @@ const DATA = {
       "id": "juin-variante",
       "title": "Variante fin juin / début juillet",
       "note": "Départ samedi 26 ou dimanche 27 juin 2027 · retour vendredi 2, samedi 3 ou dimanche 4 juillet 2027. Le retour touche le début des vacances d'été (3 juillet).",
+      "planning": "Covi Nançay 29/06–01/07 déjà refusé.",
       "noDirect": [],
       "options": [
         {
@@ -571,6 +579,7 @@ const DATA = {
   ]
 };
 const fmt=n=>n.toLocaleString("fr-FR")+" €";
+const perPerson=n=>Math.round(n/2);
 const isPreferred=o=>o.airport==="Nantes"&&o.stops==="direct"&&/transavia/i.test(o.airline)&&!/nouvelair/i.test(o.airline)&&o.outDepart>="09:00";
 const isEarly=o=>o.outDepart<"09:00";
 const all=()=>DATA.weeks.flatMap(w=>w.options.map(o=>({...o,week:w.title})));
@@ -580,16 +589,17 @@ function renderBest(){
  const cheapest=opts.slice().sort((a,b)=>a.priceEur-b.priceEur)[0];
  document.getElementById("best").innerHTML=`
  <span class="tag">★ Meilleure option préférée · Transavia direct Nantes après 9 h</span>
- <div class="price">${fmt(best.priceEur)} <small>pour ${DATA.passengers} personnes</small></div>
+ <div class="price">${fmt(best.priceEur)} <small>pour 2 personnes</small></div>
+ <div class="times">${fmt(perPerson(best.priceEur))} <span class="meta">par personne, calculé</span></div>
  <div class="times">${best.airport} → Tunis · ${best.airline} · direct</div>
  <div>Aller ${best.outDate} : <strong>${best.outDepart} → ${best.outArrive}</strong></div>
  <div>Retour ${best.backDate} : <strong>${best.backDepart} → ${best.backArrive}</strong></div>
  <p class="meta">${best.week} · relevé le ${best.checkedAt} sur ${best.source}. Prix cible : ${fmt(DATA.targetEur)}.</p>
- <p class="meta">Moins cher relevé toutes semaines : <strong>${fmt(cheapest.priceEur)}</strong> (${cheapest.week}, ${cheapest.airline}, aller ${cheapest.outDate} ${cheapest.outDepart})${isEarly(cheapest)?' <span class="badge early-badge">départ avant 9 h</span>':''}</p>`;
+ <p class="meta">Moins cher relevé toutes semaines : <strong>${fmt(cheapest.priceEur)} pour 2</strong> · <strong>${fmt(perPerson(cheapest.priceEur))} par personne, calculé</strong> (${cheapest.week}, ${cheapest.airline}, aller ${cheapest.outDate} ${cheapest.outDepart})${isEarly(cheapest)?' <span class="badge early-badge">départ avant 9 h</span>':''}</p>`;
 }
 function optHtml(o){
  return `<div class="opt">
- <div class="opt-head"><strong>${o.airport} → Tunis · ${o.airline}</strong><span class="opt-price">${fmt(o.priceEur)}</span></div>
+ <div class="opt-head"><strong>${o.airport} → Tunis · ${o.airline}</strong><span><span class="opt-price">${fmt(o.priceEur)}</span> <span class="meta">pour 2</span><div class="price1">${fmt(perPerson(o.priceEur))} par personne, calculé</div></span></div>
  <div>${o.stops==="direct"?"Direct":o.stops}${isPreferred(o)?' <span class="badge pref-badge">★ préféré</span>':''}${isEarly(o)?' <span class="badge early-badge">départ avant 9 h</span>':''}</div>
  <div>Aller ${o.outDate} : <strong class="${isEarly(o)?'early':''}">${o.outDepart} → ${o.outArrive}</strong></div>
  <div>Retour ${o.backDate} : <strong>${o.backDepart} → ${o.backArrive}</strong></div>
@@ -604,14 +614,15 @@ function renderWeeks(){
   const bp=Math.min(...sorted.map(o=>o.priceEur));
   const gap=bp>cheapest?` <span class="meta">(+${fmt(bp-cheapest)} vs semaine la moins chère)</span>`:"";
   return `<section class="card" id="${w.id}">
-  <div class="week-head"><h2>${w.title}</h2><div><span class="week-best">dès ${fmt(bp)}</span>${gap}</div></div>
+  <div class="week-head"><h2>${w.title}</h2><div><span class="week-best">dès ${fmt(bp)} pour 2 · ${fmt(perPerson(bp))} par personne, calculé</span>${gap}</div></div>
   <p class="meta">${w.note}</p>
+  ${w.planning?`<div class="plan"><strong>Planning :</strong> ${w.planning}</div>`:""}
   ${w.noDirect&&w.noDirect.length?`<div class="nodirect">${w.noDirect.join("<br>")}</div>`:""}
   ${sorted.map(optHtml).join("")}
   </section>`;}).join("");
 }
 renderNav();renderBest();renderWeeks();
-document.getElementById("footer").textContent="Dernière mise à jour des données : "+DATA.updatedAt+". Prix relevés sur Google Flights, ils peuvent évoluer : revérifier avant toute réservation. Aucune réservation n'est faite depuis cette page.";
+document.getElementById("footer").textContent="Dernière mise à jour des données : "+DATA.updatedAt+". Prix pour 2 relevés sur Google Flights ; prix par personne calculé (total divisé par 2, arrondi à l'euro), pas un tarif 1 personne relevé. Les prix peuvent évoluer : revérifier avant toute réservation. Aucune réservation n'est faite depuis cette page.";
 </script>
 </body>
 </html>

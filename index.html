@@ -4,201 +4,614 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vol Nantes / Rennes – Tunis · Veille des prix 2027</title>
-<meta name="description" content="Veille des prix Nantes/Rennes – Tunis, 2 personnes, trois semaines candidates 2027 : février, avril, juin.">
+<meta name="description" content="Veille des prix Nantes/Rennes – Tunis, 2 personnes, semaines candidates 2027 : 9-16 avril, février, avril, juin.">
 <style>
-  :root{
-    --bg:#f4f6f8; --card:#ffffff; --text:#17202a; --muted:#5b6b7a;
-    --accent:#0b6e4f; --accent-soft:#e3f2ec; --warn:#b3261e; --warn-soft:#fdecea;
-    --border:#dbe3ea; --gold:#8a6d00; --gold-soft:#fdf3d7;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#10161c; --card:#1a232e; --text:#eef3f7; --muted:#9fb0c0;
-      --accent:#3ecf9a; --accent-soft:#12352a; --warn:#ff8a80; --warn-soft:#3d1a17;
-      --border:#2c3a47; --gold:#ffd54f; --gold-soft:#3a3312; }
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
-  main{max-width:880px;margin:0 auto;padding:16px 14px 48px}
-  h1{font-size:1.55rem;margin:8px 0 4px}
-  .sub{color:var(--muted);margin:0 0 18px}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px;margin:0 0 16px}
-  .best{border:2px solid var(--accent);background:var(--accent-soft)}
-  .best .tag{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:.8rem;
-    padding:3px 10px;border-radius:999px;margin-bottom:8px}
-  @media (prefers-color-scheme: dark){ .best .tag{color:#06231a} }
-  .price{font-size:2.4rem;font-weight:800;line-height:1.1}
-  .price small{font-size:1rem;font-weight:600;color:var(--muted)}
-  .times{font-size:1.15rem;font-weight:700;margin:8px 0 2px}
-  .meta{color:var(--muted);font-size:.95rem}
-  h2{font-size:1.2rem;margin:26px 0 4px}
-  .week-head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
-  .week-best{font-weight:800;color:var(--accent)}
-  .pending{color:var(--muted);font-style:italic}
-  table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.95rem}
-  th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--border);vertical-align:top}
-  th{color:var(--muted);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.03em}
-  .early{color:var(--warn);font-weight:700}
-  .early-badge{display:inline-block;background:var(--warn-soft);color:var(--warn);font-weight:700;
-    font-size:.75rem;padding:2px 8px;border-radius:999px}
-  .pref-badge{display:inline-block;background:var(--gold-soft);color:var(--gold);font-weight:700;
-    font-size:.75rem;padding:2px 8px;border-radius:999px}
-  .rules li{margin:4px 0}
-  footer{color:var(--muted);font-size:.88rem;margin-top:28px}
-  @media (max-width:560px){
-    .price{font-size:2rem}
-    table{font-size:.88rem}
-    th:nth-child(4),td:nth-child(4){display:none}
-  }
+:root{--bg:#f4f6f8;--card:#fff;--text:#17202a;--muted:#5b6b7a;--accent:#0b6e4f;--accent-soft:#e3f2ec;--warn:#b3261e;--warn-soft:#fdecea;--border:#dbe3ea;--gold:#8a6d00;--gold-soft:#fdf3d7}
+@media (prefers-color-scheme:dark){:root{--bg:#10161c;--card:#1a232e;--text:#eef3f7;--muted:#9fb0c0;--accent:#3ecf9a;--accent-soft:#12352a;--warn:#ff8a80;--warn-soft:#3d1a17;--border:#2c3a47;--gold:#ffd54f;--gold-soft:#3a3312}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+main{max-width:880px;margin:0 auto;padding:16px 14px 48px}
+h1{font-size:1.55rem;margin:8px 0 4px}.sub{color:var(--muted);margin:0 0 14px}
+nav{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:5;display:flex;flex-wrap:wrap;gap:8px}
+nav a{flex:1 1 auto;text-align:center;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:12px 8px;font-weight:700;min-height:48px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px;margin:0 0 16px;scroll-margin-top:76px}
+.best{border:2px solid var(--accent);background:var(--accent-soft)}
+.tag{display:inline-block;background:var(--accent);color:#fff;font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.price{font-size:2.4rem;font-weight:800;line-height:1.1}.price small{font-size:1rem;font-weight:600;color:var(--muted)}
+.times{font-size:1.15rem;font-weight:700;margin:8px 0 2px}.meta{color:var(--muted);font-size:.95rem}
+h2{font-size:1.25rem;margin:4px 0}
+.week-head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
+.week-best{font-weight:800;color:var(--accent);font-size:1.1rem}
+.opt{border-top:1px solid var(--border);padding:14px 0}
+.opt-head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
+.opt-price{font-size:1.5rem;font-weight:800}
+.early{color:var(--warn);font-weight:800}
+.badge{display:inline-block;font-weight:700;font-size:.78rem;padding:3px 9px;border-radius:999px;margin:2px 4px 2px 0}
+.early-badge{background:var(--warn-soft);color:var(--warn)}
+.pref-badge{background:var(--gold-soft);color:var(--gold)}
+.nodirect{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:10px 12px;margin:10px 0;font-weight:600}
+.rules li{margin:4px 0}footer{color:var(--muted);font-size:.88rem;margin-top:28px}
+@media (max-width:560px){.price{font-size:2rem}nav a{flex:1 1 30%;font-size:.92rem}}
 </style>
 </head>
 <body>
 <main>
-  <h1>✈️ Vol Nantes / Rennes – Tunis</h1>
-  <p class="sub">Veille des prix pour <strong>2 personnes</strong>, en <strong>euros</strong>, prix cible <strong>600 €</strong>.
-  Trois semaines candidates en 2027 : février, avril et juin.</p>
-
-  <section class="card best" id="best"></section>
-
-  <section class="card">
-    <strong>Mes règles</strong>
-    <ul class="rules">
-      <li><strong>Nantes : vols directs uniquement.</strong> Rennes : escales acceptées.</li>
-      <li>Préférence : <strong>Transavia direct au départ de Nantes, départ après 9 h</strong> (pas de départ vers 6 h du matin, il faut être à l'aéroport trop tôt). Retour tardif accepté.</li>
-      <li>Les départs avant 9 h sont signalés en rouge.</li>
-      <li>Prix pour 2 personnes, taxes incluses, relevés datés avec leur source.</li>
-    </ul>
-  </section>
-
-  <div id="weeks"></div>
-
-  <footer id="footer"></footer>
+<h1>✈️ Vol Nantes / Rennes – Tunis</h1>
+<p class="sub">Veille des prix pour <strong>2 personnes</strong>, en <strong>euros</strong>, taxes incluses, prix cible <strong>600 €</strong>. Relevé Google Flights du <strong>12 décembre 2026</strong>.</p>
+<nav id="nav"></nav>
+<section class="card best" id="best"></section>
+<section class="card"><strong>Mes règles</strong>
+<ul class="rules">
+<li><strong>Nantes : vols directs uniquement.</strong> Rennes : escales acceptées.</li>
+<li>Préférence : <strong>Transavia direct au départ de Nantes, départ après 9 h</strong> (pas de départ vers 6 h). Retour tardif accepté.</li>
+<li>Départs avant 9 h signalés en rouge. Billets séparés et compartiment supérieur non inclus indiqués quand le relevé le précise.</li>
+</ul></section>
+<div id="weeks"></div>
+<footer id="footer"></footer>
 </main>
-
 <script>
-/* ============================================================
-   DONNÉES — c'est ici qu'on met à jour les prix.
-   Pour chaque relevé, ajouter une option dans "options" de la
-   semaine concernée, avec les horaires exacts et la source.
-   Ne jamais inventer un prix : si une semaine n'a pas encore
-   été relevée, laisser "options": [] et l'affichage indiquera
-   honnêtement « relevé en cours ».
-   ============================================================ */
+/* DONNÉES — relevé réel Google Flights du 12/12/2026, prix totaux aller-retour pour 2, euros, taxes incluses.
+   Mettre à jour ici à chaque relevé, ne jamais inventer un prix. */
 const DATA = {
-  updatedAt: "12 décembre 2026",
-  targetEur: 600,
-  passengers: 2,
-  weeks: [
+  "updatedAt": "12 décembre 2026",
+  "targetEur": 600,
+  "passengers": 2,
+  "weeks": [
     {
-      id: "fevrier",
-      title: "Semaine de février",
-      note: "Départ samedi 20 ou dimanche 21 février 2027 · retour vendredi 26, samedi 27 ou dimanche 28 février 2027. Semaine libre dans l'agenda, mais vacances scolaires zones A et B.",
-      options: []
-    },
-    {
-      id: "avril",
-      title: "Semaine d'avril",
-      note: "Départ samedi 17 ou dimanche 18 avril 2027 · retour vendredi 23, samedi 24 ou dimanche 25 avril 2027. Vacances scolaires zone B : billets probablement plus chers.",
-      options: []
-    },
-    {
-      id: "juin",
-      title: "Semaine de juin",
-      note: "Départ samedi 19 ou dimanche 20 juin 2027 · retour vendredi 25, samedi 26 ou dimanche 27 juin 2027. Hors vacances scolaires, semaine Tunisie visée.",
-      options: [
+      "id": "avril-9-16",
+      "title": "9–16 avril · préférence épouse",
+      "note": "Aller vendredi 9 avril 2027, retour vendredi 16 avril 2027. Dates préférées par l'épouse de MM ; tarif Transavia signalé par MM et vérifié au relevé. Attention planning : Crêpe de Brocéliande confirmée 12–14 avril, fenêtre jusqu'au 5 juin.",
+      "noDirect": [],
+      "options": [
         {
-          airport: "Nantes",
-          airline: "Transavia",
-          stops: 0,
-          outDate: "dimanche 20 juin 2027",
-          outDepart: "17:15",
-          outArrive: "18:45",
-          backDate: "vendredi 25 juin 2027",
-          backDepart: "08:15",
-          backArrive: "11:50",
-          priceEur: 328,
-          source: "Google Flights",
-          checkedAt: "12 décembre 2026"
+          "airport": "Nantes",
+          "airline": "Transavia",
+          "stops": "direct",
+          "outDate": "vendredi 9 avril 2027",
+          "outDepart": "06:00",
+          "outArrive": "07:30",
+          "backDate": "vendredi 16 avril 2027",
+          "backDepart": "08:15",
+          "backArrive": "11:50",
+          "priceEur": 292,
+          "notes": "Compartiment supérieur (bagage cabine) non inclus. Pas de billets séparés. Départ avant 9 h : être à l'aéroport très tôt.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
         }
       ]
     },
     {
-      id: "juin-variante",
-      title: "Variante fin juin / début juillet",
-      note: "Départ samedi 26 ou dimanche 27 juin 2027 · retour vendredi 2, samedi 3 ou dimanche 4 juillet 2027. Le retour touche le début des vacances d'été (3 juillet).",
-      options: []
+      "id": "fevrier",
+      "title": "Semaine de février",
+      "note": "Départ samedi 20 ou dimanche 21 février 2027 · retour vendredi 26, samedi 27 ou dimanche 28 février 2027. Vacances scolaires zones A et B.",
+      "noDirect": [
+        "Nantes 20 → 26 février : aucun vol direct",
+        "Nantes 20 → 28 février : aucun vol direct",
+        "Nantes départ dimanche 21 février : aucun vol direct (toutes dates de retour)"
+      ],
+      "options": [
+        {
+          "airport": "Nantes",
+          "airline": "Transavia",
+          "stops": "direct",
+          "outDate": "samedi 20 février 2027",
+          "outDepart": "16:55",
+          "outArrive": "19:30",
+          "backDate": "samedi 27 février 2027",
+          "backDepart": "20:15",
+          "backArrive": "22:50",
+          "priceEur": 644,
+          "notes": "Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair",
+          "stops": "direct",
+          "outDate": "samedi 20 février 2027",
+          "outDepart": "19:35",
+          "outArrive": "22:00",
+          "backDate": "samedi 27 février 2027",
+          "backDepart": "16:15",
+          "backArrive": "18:45",
+          "priceEur": 696,
+          "notes": "",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "samedi 20 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "vendredi 26 février 2027",
+          "backDepart": "05:30",
+          "backArrive": "16:15",
+          "priceEur": 1559,
+          "notes": "Retour : escales Paris CDG + Amsterdam. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "samedi 20 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "samedi 27 février 2027",
+          "backDepart": "05:30",
+          "backArrive": "17:40",
+          "priceEur": 1255,
+          "notes": "Retour : escales Paris CDG + Amsterdam. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "samedi 20 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "dimanche 28 février 2027",
+          "backDepart": "17:15",
+          "backArrive": "10:20 (lendemain)",
+          "priceEur": 935,
+          "notes": "Retour : escale Paris CDG 13 h 20. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "dimanche 21 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "vendredi 26 février 2027",
+          "backDepart": "05:30",
+          "backArrive": "16:15",
+          "priceEur": 1451,
+          "notes": "Retour : escales Paris CDG + Amsterdam. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "dimanche 21 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "samedi 27 février 2027",
+          "backDepart": "05:30",
+          "backArrive": "17:40",
+          "priceEur": 1147,
+          "notes": "Retour : escales Paris CDG + Amsterdam. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 8 h 40",
+          "outDate": "dimanche 21 février 2027",
+          "outDepart": "11:05",
+          "outArrive": "23:20",
+          "backDate": "dimanche 28 février 2027",
+          "backDepart": "17:15",
+          "backArrive": "10:20 (lendemain)",
+          "priceEur": 829,
+          "notes": "Retour : escale Paris CDG 13 h 20. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "avril",
+      "title": "Semaine d'avril (17–25)",
+      "note": "Départ samedi 17 ou dimanche 18 avril 2027 · retour vendredi 23, samedi 24 ou dimanche 25 avril 2027. Vacances scolaires zone B : prix élevés.",
+      "noDirect": [
+        "Nantes départ dimanche 18 avril : aucun vol direct (toutes dates de retour)"
+      ],
+      "options": [
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair aller / Transavia retour",
+          "stops": "direct",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "vendredi 23 avril 2027",
+          "backDepart": "08:15",
+          "backArrive": "11:50",
+          "priceEur": 1168,
+          "notes": "Billets séparés. Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair",
+          "stops": "direct",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "samedi 24 avril 2027",
+          "backDepart": "12:10",
+          "backArrive": "15:40",
+          "priceEur": 1622,
+          "notes": "",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair aller / Transavia retour",
+          "stops": "direct",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "dimanche 25 avril 2027",
+          "backDepart": "19:30",
+          "backArrive": "23:05",
+          "priceEur": 1168,
+          "notes": "Billets séparés. Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "vendredi 23 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 980,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "samedi 24 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 1088,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 17 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "dimanche 25 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 1126,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 4 h",
+          "outDate": "dimanche 18 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "17:40",
+          "backDate": "vendredi 23 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 932,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 4 h",
+          "outDate": "dimanche 18 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "17:40",
+          "backDate": "samedi 24 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 1040,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 4 h",
+          "outDate": "dimanche 18 avril 2027",
+          "outDepart": "11:05",
+          "outArrive": "17:40",
+          "backDate": "dimanche 25 avril 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 1078,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "juin",
+      "title": "Semaine de juin",
+      "note": "Départ samedi 19 ou dimanche 20 juin 2027 · retour vendredi 25, samedi 26 ou dimanche 27 juin 2027. Hors vacances scolaires, semaine Tunisie visée.",
+      "noDirect": [],
+      "options": [
+        {
+          "airport": "Nantes",
+          "airline": "Transavia",
+          "stops": "direct",
+          "outDate": "dimanche 20 juin 2027",
+          "outDepart": "17:15",
+          "outArrive": "18:45",
+          "backDate": "vendredi 25 juin 2027",
+          "backDepart": "08:15",
+          "backArrive": "11:50",
+          "priceEur": 328,
+          "notes": "",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        }
+      ]
+    },
+    {
+      "id": "juin-variante",
+      "title": "Variante fin juin / début juillet",
+      "note": "Départ samedi 26 ou dimanche 27 juin 2027 · retour vendredi 2, samedi 3 ou dimanche 4 juillet 2027. Le retour touche le début des vacances d'été (3 juillet).",
+      "noDirect": [],
+      "options": [
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair aller / Transavia retour",
+          "stops": "direct",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "vendredi 2 juillet 2027",
+          "backDepart": "08:15",
+          "backArrive": "11:50",
+          "priceEur": 532,
+          "notes": "Billets séparés. Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair",
+          "stops": "direct",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "samedi 3 juillet 2027",
+          "backDepart": "12:10",
+          "backArrive": "15:40",
+          "priceEur": 610,
+          "notes": "Billets séparés.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Nouvelair aller / Transavia retour",
+          "stops": "direct",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "16:30",
+          "outArrive": "17:55",
+          "backDate": "dimanche 4 juillet 2027",
+          "backDepart": "19:30",
+          "backArrive": "23:05",
+          "priceEur": 540,
+          "notes": "Billets séparés. Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Transavia",
+          "stops": "direct",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "17:15",
+          "outArrive": "18:45",
+          "backDate": "vendredi 2 juillet 2027",
+          "backDepart": "08:15",
+          "backArrive": "11:50",
+          "priceEur": 378,
+          "notes": "Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Transavia aller / Nouvelair retour",
+          "stops": "direct",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "17:15",
+          "outArrive": "18:45",
+          "backDate": "samedi 3 juillet 2027",
+          "backDepart": "12:10",
+          "backArrive": "15:40",
+          "priceEur": 456,
+          "notes": "Billets séparés. Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Nantes",
+          "airline": "Transavia",
+          "stops": "direct",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "17:15",
+          "outArrive": "18:45",
+          "backDate": "dimanche 4 juillet 2027",
+          "backDepart": "19:30",
+          "backArrive": "23:05",
+          "priceEur": 386,
+          "notes": "Compartiment supérieur (bagage cabine) non inclus.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "vendredi 2 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 868,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "samedi 3 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 778,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "samedi 26 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "dimanche 4 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 744,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "vendredi 2 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 980,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "samedi 3 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 892,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        },
+        {
+          "airport": "Rennes",
+          "airline": "Air France / KLM (HOP)",
+          "stops": "escale Paris CDG 9 h 10",
+          "outDate": "dimanche 27 juin 2027",
+          "outDepart": "11:05",
+          "outArrive": "22:50",
+          "backDate": "dimanche 4 juillet 2027",
+          "backDepart": "18:45",
+          "backArrive": "10:15 (lendemain)",
+          "priceEur": 856,
+          "notes": "Retour : escale Paris CDG 10 h 55, arrivée le lendemain. Option la moins chère relevée depuis Rennes pour ces dates.",
+          "source": "Google Flights",
+          "checkedAt": "12 décembre 2026"
+        }
+      ]
     }
   ]
 };
-
-/* ---------- Affichage (ne pas modifier pour un simple relevé) ---------- */
-const fmt = n => n.toLocaleString("fr-FR") + " €";
-const isPreferred = o => o.airport === "Nantes" && o.stops === 0 &&
-  /transavia/i.test(o.airline) && o.outDepart >= "09:00";
-const isEarly = o => o.outDepart < "09:00";
-
-function allOptions() {
-  return DATA.weeks.flatMap(w => w.options.map(o => ({ ...o, week: w.title })));
+const fmt=n=>n.toLocaleString("fr-FR")+" €";
+const isPreferred=o=>o.airport==="Nantes"&&o.stops==="direct"&&/transavia/i.test(o.airline)&&!/nouvelair/i.test(o.airline)&&o.outDepart>="09:00";
+const isEarly=o=>o.outDepart<"09:00";
+const all=()=>DATA.weeks.flatMap(w=>w.options.map(o=>({...o,week:w.title})));
+function renderNav(){document.getElementById("nav").innerHTML=DATA.weeks.map(w=>`<a href="#${w.id}">${w.title.split("·")[0].trim()}</a>`).join("");}
+function renderBest(){
+ const opts=all(),pref=opts.filter(isPreferred).sort((a,b)=>a.priceEur-b.priceEur),best=pref[0];
+ const cheapest=opts.slice().sort((a,b)=>a.priceEur-b.priceEur)[0];
+ document.getElementById("best").innerHTML=`
+ <span class="tag">★ Meilleure option préférée · Transavia direct Nantes après 9 h</span>
+ <div class="price">${fmt(best.priceEur)} <small>pour ${DATA.passengers} personnes</small></div>
+ <div class="times">${best.airport} → Tunis · ${best.airline} · direct</div>
+ <div>Aller ${best.outDate} : <strong>${best.outDepart} → ${best.outArrive}</strong></div>
+ <div>Retour ${best.backDate} : <strong>${best.backDepart} → ${best.backArrive}</strong></div>
+ <p class="meta">${best.week} · relevé le ${best.checkedAt} sur ${best.source}. Prix cible : ${fmt(DATA.targetEur)}.</p>
+ <p class="meta">Moins cher relevé toutes semaines : <strong>${fmt(cheapest.priceEur)}</strong> (${cheapest.week}, ${cheapest.airline}, aller ${cheapest.outDate} ${cheapest.outDepart})${isEarly(cheapest)?' <span class="badge early-badge">départ avant 9 h</span>':''}</p>`;
 }
-
-function renderBest() {
-  const opts = allOptions();
-  const el = document.getElementById("best");
-  if (!opts.length) {
-    el.innerHTML = "<strong>Relevé en cours…</strong>";
-    return;
-  }
-  const preferred = opts.filter(isPreferred).sort((a, b) => a.priceEur - b.priceEur);
-  const best = preferred[0] || opts.slice().sort((a, b) => a.priceEur - b.priceEur)[0];
-  el.innerHTML = `
-    <span class="tag">${isPreferred(best) ? "★ Meilleure option préférée" : "Meilleure option relevée"}</span>
-    <div class="price">${fmt(best.priceEur)} <small>pour ${DATA.passengers} personnes</small></div>
-    <div class="times">${best.airport} → Tunis · ${best.airline}${best.stops === 0 ? " · direct" : " · " + best.stops + " escale(s)"}</div>
-    <div>Aller ${best.outDate} : <strong>${best.outDepart} → ${best.outArrive}</strong></div>
-    <div>Retour ${best.backDate} : <strong>${best.backDepart} → ${best.backArrive}</strong></div>
-    <p class="meta">${best.week} · relevé le ${best.checkedAt} sur ${best.source}. Prix cible : ${fmt(DATA.targetEur)}.</p>`;
+function optHtml(o){
+ return `<div class="opt">
+ <div class="opt-head"><strong>${o.airport} → Tunis · ${o.airline}</strong><span class="opt-price">${fmt(o.priceEur)}</span></div>
+ <div>${o.stops==="direct"?"Direct":o.stops}${isPreferred(o)?' <span class="badge pref-badge">★ préféré</span>':''}${isEarly(o)?' <span class="badge early-badge">départ avant 9 h</span>':''}</div>
+ <div>Aller ${o.outDate} : <strong class="${isEarly(o)?'early':''}">${o.outDepart} → ${o.outArrive}</strong></div>
+ <div>Retour ${o.backDate} : <strong>${o.backDepart} → ${o.backArrive}</strong></div>
+ ${o.notes?`<div class="meta">${o.notes}</div>`:''}
+ <div class="meta">Source : ${o.source}, relevé le ${o.checkedAt} · prix total aller-retour pour 2, taxes incluses.</div>
+ </div>`;
 }
-
-function renderWeeks() {
-  const cheapest = Math.min(...DATA.weeks.map(w =>
-    w.options.length ? Math.min(...w.options.map(o => o.priceEur)) : Infinity));
-  document.getElementById("weeks").innerHTML = DATA.weeks.map(w => {
-    const sorted = w.options.slice().sort((a, b) =>
-      (isPreferred(b) - isPreferred(a)) || (a.priceEur - b.priceEur));
-    const bestPrice = sorted.length ? Math.min(...sorted.map(o => o.priceEur)) : null;
-    const gap = bestPrice !== null && isFinite(cheapest) && bestPrice > cheapest
-      ? ` <span class="meta">(+${fmt(bestPrice - cheapest)} vs semaine la moins chère)</span>` : "";
-    const head = bestPrice !== null
-      ? `<span class="week-best">dès ${fmt(bestPrice)}</span>${gap}`
-      : `<span class="pending">relevé en cours</span>`;
-    const body = sorted.length ? `
-      <table>
-        <thead><tr><th>Départ</th><th>Aller</th><th>Retour</th><th>Compagnie</th><th>Prix (2 pers.)</th></tr></thead>
-        <tbody>
-        ${sorted.map(o => `
-          <tr>
-            <td>${o.airport}${o.stops ? "<br><span class='meta'>" + o.stops + " escale(s)</span>" : "<br><span class='meta'>direct</span>"}
-              ${isPreferred(o) ? "<br><span class='pref-badge'>★ préféré</span>" : ""}
-              ${isEarly(o) ? "<br><span class='early-badge'>départ avant 9 h</span>" : ""}</td>
-            <td>${o.outDate}<br><strong class="${isEarly(o) ? "early" : ""}">${o.outDepart} → ${o.outArrive}</strong></td>
-            <td>${o.backDate}<br><strong>${o.backDepart} → ${o.backArrive}</strong></td>
-            <td>${o.airline}<br><span class="meta">${o.source}, ${o.checkedAt}</span></td>
-            <td><strong>${fmt(o.priceEur)}</strong></td>
-          </tr>`).join("")}
-        </tbody>
-      </table>`
-      : `<p class="pending">Relevé en cours pour cette semaine — aucun prix affiché tant qu'il n'a pas été vérifié.</p>`;
-    return `<section class="card">
-      <div class="week-head"><h2>${w.title}</h2><div>${head}</div></div>
-      <p class="meta">${w.note}</p>${body}
-    </section>`;
-  }).join("");
+function renderWeeks(){
+ const cheapest=Math.min(...DATA.weeks.map(w=>Math.min(...w.options.map(o=>o.priceEur))));
+ document.getElementById("weeks").innerHTML=DATA.weeks.map(w=>{
+  const sorted=w.options.slice().sort((a,b)=>(isPreferred(b)-isPreferred(a))||(a.priceEur-b.priceEur));
+  const bp=Math.min(...sorted.map(o=>o.priceEur));
+  const gap=bp>cheapest?` <span class="meta">(+${fmt(bp-cheapest)} vs semaine la moins chère)</span>`:"";
+  return `<section class="card" id="${w.id}">
+  <div class="week-head"><h2>${w.title}</h2><div><span class="week-best">dès ${fmt(bp)}</span>${gap}</div></div>
+  <p class="meta">${w.note}</p>
+  ${w.noDirect&&w.noDirect.length?`<div class="nodirect">${w.noDirect.join("<br>")}</div>`:""}
+  ${sorted.map(optHtml).join("")}
+  </section>`;}).join("");
 }
-
-renderBest();
-renderWeeks();
-document.getElementById("footer").textContent =
-  "Dernière mise à jour des données : " + DATA.updatedAt +
-  ". Prix relevés manuellement, ils peuvent évoluer : revérifier avant toute réservation. Aucune réservation n'est faite depuis cette page.";
+renderNav();renderBest();renderWeeks();
+document.getElementById("footer").textContent="Dernière mise à jour des données : "+DATA.updatedAt+". Prix relevés sur Google Flights, ils peuvent évoluer : revérifier avant toute réservation. Aucune réservation n'est faite depuis cette page.";
 </script>
 </body>
 </html>
